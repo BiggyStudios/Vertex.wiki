@@ -1,7 +1,7 @@
 <details>
-  <summary><a href="https://github.com/BiggyStudios/Vertex/wiki/API">API</a></summary>
+  <summary><h3><a href="https://github.com/BiggyStudios/Vertex/wiki/API">API</a></h3></summary>
    <ul><details>
-     <summary><a href="">Classes</a></summary>
-     <ul><a href="">Time.cs</a></summary></ul>
+     <summary><h4><a href="">Classes</a></h4></summary>
+       <ul><h5><a href="">Time.cs</a></ul>
    </details></ul>
 </details>
