@@ -1,1 +1,2 @@
-* **[API](https://github.com/BiggyStudios/Vertex/wiki/API)**> * **[Scripting]()**
+* **[API](https://github.com/BiggyStudios/Vertex/wiki/API)**
+>* **[Scripting]()**
