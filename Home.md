@@ -1,1 +1,1 @@
-This wiki is a scuffed ball fest ik
+This wiki is a scuffed ball fest ik.
